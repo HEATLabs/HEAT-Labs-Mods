@@ -15,6 +15,12 @@
 		<priority>0.8</priority>
 	</url>
 	<url>
+		<loc>https://mods.heatlabs.net/details/replay-manager</loc>
+		<lastmod>2026-11-19</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.8</priority>
+	</url>
+	<url>
 		<loc>https://mods.heatlabs.net/details/fuse</loc>
 		<lastmod>2026-11-19</lastmod>
 		<changefreq>weekly</changefreq>
@@ -22,6 +28,12 @@
 	</url>
 	<url>
 		<loc>https://mods.heatlabs.net/details/sentinel</loc>
+		<lastmod>2026-11-19</lastmod>
+		<changefreq>weekly</changefreq>
+		<priority>0.8</priority>
+	</url>
+	<url>
+		<loc>https://mods.heatlabs.net/details/heat-stats-tracker</loc>
 		<lastmod>2026-11-19</lastmod>
 		<changefreq>weekly</changefreq>
 		<priority>0.8</priority>
