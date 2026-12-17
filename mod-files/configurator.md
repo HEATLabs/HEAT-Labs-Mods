@@ -2,7 +2,7 @@
 name: Game Configurator
 description: Configure your World of Tanks HEAT instance with advanced settings and customisation. 
 page-image: https://cdn6.heatlabs.net/mods/GameConfigurator.webp
-compatible-version: 1.2.2
+compatible-version: 1.3.0.2
 status: Available # Available | Work in Progress | Beta Testing | Discontinued
 category: Gameplay, Interface # First category is primary, others are secondary: Gameplay | Interface | Audio | Visual | Model | Performance | Loader | Statistics
 type: Open Source # Open Source | Closed Source
